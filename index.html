@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>懒大王空课速查工具</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="hero">
+        <p class="eyebrow">Timetable Lookup</p>
+        <h1>懒大王空课速查工具</h1>
+        <p class="hero-contact">有问题请联系懒大王 vx：Guo0001215</p>
+        <p class="hero-text">
+          输入日期和节次，快速查出这节课谁没有课，并直接显示所属部门。
+        </p>
+      </section>
+
+      <section class="panel query-panel">
+        <form id="lookup-form" class="form">
+          <label class="field">
+            <span>日期</span>
+            <input id="date-input" name="date" type="date" required />
+          </label>
+
+          <label class="field">
+            <span>第几节课</span>
+            <select id="period-input" name="period" required>
+              <option value="1">第1节</option>
+              <option value="2">第2节</option>
+              <option value="3">第3节</option>
+              <option value="4">第4节</option>
+              <option value="5">第5节</option>
+              <option value="6">第6节</option>
+              <option value="7">第7节</option>
+              <option value="8">第8节</option>
+              <option value="9">第9节</option>
+              <option value="10">第10节</option>
+            </select>
+          </label>
+
+          <button type="submit" class="submit-btn">开始查询</button>
+        </form>
+
+        <div class="meta">
+          <p id="meta-text"></p>
+          <p class="meta-hint">
+            默认按 <strong>2026-03-02</strong> 作为第 1 周周一计算周次。
+          </p>
+        </div>
+      </section>
+
+      <section class="panel result-panel">
+        <div id="result-summary" class="result-summary">
+          请选择日期和节次后查询。
+        </div>
+        <div id="result-list" class="result-list empty"></div>
+      </section>
+    </main>
+
+    <script src="./schedule-data.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>

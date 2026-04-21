@@ -3,57 +3,62 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>懒大王空课速查工具</title>
+    <title>&#25042;&#22823;&#29579;&#31354;&#35838;&#36895;&#26597;&#24037;&#20855;</title>
     <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
     <main class="page">
       <section class="hero">
         <p class="eyebrow">Timetable Lookup</p>
-        <h1>懒大王空课速查工具</h1>
-        <p class="hero-contact">有问题请联系懒大王 vx：Guo0001215</p>
+        <h1>&#25042;&#22823;&#29579;&#31354;&#35838;&#36895;&#26597;&#24037;&#20855;</h1>
+        <p class="hero-contact">
+          &#26377;&#38382;&#39064;&#35831;&#32852;&#31995;&#25042;&#22823;&#29579; vx&#65306;Guo0001215
+        </p>
         <p class="hero-text">
-          输入日期和节次，快速查出这节课谁没有课，并直接显示所属部门。
+          &#36755;&#20837;&#26085;&#26399;&#21644;&#33410;&#27425;&#65292;&#24555;&#36895;&#26597;&#20986;&#36825;&#33410;&#35838;&#35841;&#27809;&#26377;&#35838;&#65292;&#24182;&#30452;&#25509;&#26174;&#31034;&#25152;&#23646;&#37096;&#38376;&#12290;
         </p>
       </section>
 
       <section class="panel query-panel">
         <form id="lookup-form" class="form">
           <label class="field">
-            <span>日期</span>
+            <span>&#26085;&#26399;</span>
             <input id="date-input" name="date" type="date" required />
           </label>
 
           <label class="field">
-            <span>第几节课</span>
+            <span>&#31532;&#20960;&#33410;&#35838;</span>
             <select id="period-input" name="period" required>
-              <option value="1">第1节</option>
-              <option value="2">第2节</option>
-              <option value="3">第3节</option>
-              <option value="4">第4节</option>
-              <option value="5">第5节</option>
-              <option value="6">第6节</option>
-              <option value="7">第7节</option>
-              <option value="8">第8节</option>
-              <option value="9">第9节</option>
-              <option value="10">第10节</option>
+              <option value="1">&#31532;1&#33410;</option>
+              <option value="2">&#31532;2&#33410;</option>
+              <option value="3">&#31532;3&#33410;</option>
+              <option value="4">&#31532;4&#33410;</option>
+              <option value="5">&#31532;5&#33410;</option>
+              <option value="6">&#31532;6&#33410;</option>
+              <option value="7">&#31532;7&#33410;</option>
+              <option value="8">&#31532;8&#33410;</option>
+              <option value="9">&#31532;9&#33410;</option>
+              <option value="10">&#31532;10&#33410;</option>
             </select>
           </label>
 
-          <button type="submit" class="submit-btn">开始查询</button>
+          <button type="submit" class="submit-btn">
+            &#24320;&#22987;&#26597;&#35810;
+          </button>
         </form>
 
         <div class="meta">
           <p id="meta-text"></p>
           <p class="meta-hint">
-            默认按 <strong>2026-03-02</strong> 作为第 1 周周一计算周次。
+            &#40664;&#35748;&#25353; <strong>2026-03-02</strong>
+            &#20316;&#20026;&#31532; 1 &#21608;&#21608;&#19968;&#35745;&#31639;&#21608;&#27425;&#12290;
           </p>
         </div>
       </section>
 
       <section class="panel result-panel">
         <div id="result-summary" class="result-summary">
-          请选择日期和节次后查询。
+          &#35831;&#36873;&#25321;&#26085;&#26399;&#21644;&#33410;&#27425;&#21518;&#26597;&#35810;&#12290;
         </div>
         <div id="result-list" class="result-list empty"></div>
       </section>
